@@ -1,0 +1,4 @@
+anthropic
+snowflake-connector-python
+reportlab==3.6.13
+pandas

@@ -1,0 +1,8 @@
+.env
+.DS_Store
+*.pyc
+*.pyo
+__pycache__/
+*.gz
+logs/
+plugins/
